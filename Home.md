@@ -35,3 +35,5 @@ core.chain(test, (input, callback) => {
 
 ### `core.data(path: string, ...more: string[])`
 - Returns: `<any>`
+
+Does a very epic thing (need to write description)
